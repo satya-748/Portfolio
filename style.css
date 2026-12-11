@@ -1554,6 +1554,14 @@ button {
     height: 60px;
   }
 
+  .header-inner {
+    gap: 12px;
+  }
+
+  .brand-wordmark {
+    font-size: 0.96rem;
+  }
+
   .primary-nav {
     display: none;
   }
